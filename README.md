@@ -1,4 +1,3 @@
-![Achievements Tab Banner](sprites/achievements/Achievements-banner.png)
 # Achievements Tab
 
 **Achievements Tab** is a Mindustry mod that adds an in-game achievements menu and tracks achievement progress separately from the game's built-in achievement system.
