@@ -1,0 +1,10 @@
+{
+  "name": "achievements-tab",
+  "displayName": "Achievements Tab",
+  "author": "Lainoy",
+  "description": "Adds an achievements menu to the game.",
+  "version": "1.2",
+  "minGameVersion": "160.7",
+  "main": "scripts/main.js",
+  "hidden": true
+}
