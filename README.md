@@ -36,12 +36,6 @@ The mod is loaded from `scripts/main.js`, as specified in `mod.json`.
 - Steam-only entries are informational in versions that cannot complete them.
 - Use the in-game reset option carefully: it permanently clears the mod's saved achievement progress.
 
-## Repository
-
-Source code, achievement definitions, and image assets are maintained in this repository:
-
-https://github.com/lainoy/Achievements_tab
-
 ## Credits
 
 Created and maintained by **Lainoy**.
