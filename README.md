@@ -4,15 +4,12 @@
 
 ## Features
 
-- An in-game achievements list with **All**, **Completed**, **In progress**, **Not completed**, and **Old** filters.
-- Serpulo and Erekir categories.
+- An in-game achievements list with **All**, **Completed**, **In progress** and **Not completed**filters.
 - Achievement search and completion counter.
 - Achievement notifications and optional unlock icons.
 - Optional achievement numbering and adjustable number opacity.
 - An option to show Steam-only achievements in the list.
-- A sandbox-mode option for earning achievements.
 - A reset option for the mod's achievement progress.
-- Hidden-achievement descriptions.
 - Interface translations for Russian, English, French, Spanish, and Chinese.
 
 The repository currently contains **88 achievement entries** in `achievements.json`. The catalog and features may change between releases.
